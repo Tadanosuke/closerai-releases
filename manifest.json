@@ -1,26 +1,26 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.3",
-  "released_at": "2026-11-27T06:30:54.322355+00:00",
+  "version": "0.2.4",
+  "released_at": "2026-11-28T12:23:31.650016+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.3/CLOSERAI-update-windows.zip",
-      "sha256": "48c522e09c3075d5ccb03142ceab3d7e694f6e11a623d68a13f337b40d91cd23",
-      "size": 14302265
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.4/CLOSERAI-update-windows.zip",
+      "sha256": "fcdf56a0929c295e785e0f515803757eccb869813f1720358f8f9a2a80fa4995",
+      "size": 14308197
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.3/CLOSERAI-update-macos.zip",
-      "sha256": "4acd0466b9637b773284133dcc246a1c4d081b8c985089c620cecee9861e7372",
-      "size": 40684552
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.4/CLOSERAI-update-macos.zip",
+      "sha256": "d9ccf47ed4e5ce51482ba6517e3d23cad1a99c8cbc8947ecff8b33ac61579343",
+      "size": 40693279
     }
   },
   "notes": {
     "summary": "",
     "cautions": ""
   },
-  "signature": "A5xDWBeVC3DyMUW4XRZwxEvX5i74G/l1yiz45TGrTe180ajs6D73IB8vHhKEEB1o+bvJt4UjdRXpD0Adm0rwBA=="
+  "signature": "D9rAQRaC43RgDDZ5oJO0Q2WL8UYFl+1W5wbmP16s6uZnfJ6KQ4khCY5/ZGodK/HH4hW6eTkc9XBuPppUedXSDA=="
 }
