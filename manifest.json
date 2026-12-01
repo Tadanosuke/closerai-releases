@@ -1,31 +1,31 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.16",
-  "released_at": "2026-12-01T09:38:48.335656+00:00",
+  "version": "0.2.17",
+  "released_at": "2026-12-01T14:42:11.016385+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.16/CloserAI-update-windows.zip",
-      "sha256": "34555f0ae8242fa416260f3231d6b9e04cd262b72fdbe0b7712ed134f6520f45",
-      "size": 14405438
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.17/CloserAI-update-windows.zip",
+      "sha256": "409cdae122713b3c80cae13fdf55ab317d300d02f3a1d0e6b0846fee131de243",
+      "size": 14408379
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.16/CloserAI-update-macos.zip",
-      "sha256": "6f6ed9ab824fc20f4bf53771fe9bcb8cc242b1d2fe70007a6aa77e507777593a",
-      "size": 40805099
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.17/CloserAI-update-macos.zip",
+      "sha256": "7efca958012572f4ffcfba0e0408b5b8d0c27bad02bc2214d057d78b57ecf89e",
+      "size": 40808756
     },
     "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.16/CloserAI-Muse-0.2.16.tar.gz",
-      "sha256": "27ee223907dbae7dfae82fc1d7f64e648378b19734ca97f94c23444c7e0f456d",
-      "size": 515301
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.17/CloserAI-Muse-0.2.17.tar.gz",
+      "sha256": "4dd143d3bc868620e888cdde291412a2a4be698fcfd853f6c748e890f11c03ab",
+      "size": 517841
     }
   },
   "notes": {
     "summary": "",
     "cautions": ""
   },
-  "signature": "P+RYOh3ELMbcRP0KVrPThaLw1LzJAFYmN/zU4o4TeUp5CG2RQRiG991RWEwHrMm5n4XWOmj3dMdbkTlZOlE3CA=="
+  "signature": "38gJ6YP0tMUgRBdkWhKoviSpE0inW/WRBWHzlRkiHGIDGaCe/33NAdLKLu4iIQAQ7pCptjwjUTvC9izIGzkCDg=="
 }
