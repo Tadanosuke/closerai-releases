@@ -2,7 +2,7 @@
   "format": "closer-update-manifest",
   "manifest_version": 1,
   "version": "0.2.20",
-  "released_at": "2026-12-02T00:38:33.820352+00:00",
+  "released_at": "2026-12-02T01:05:44.226625+00:00",
   "distribution": {
     "enabled": true
   },
@@ -27,5 +27,5 @@
     "summary": "",
     "cautions": ""
   },
-  "signature": "RG0TszGmuVo85V2h5r4vYn/K8SumFmFcR16YdeEZ4X+kkoivaGUyG14AOyR2VBxCm8AkTMBI1nRBp9QxvvnxCQ=="
+  "signature": "f3mqG7CJZlnEYO892rx1rgqCXcwTJZCWvo2GcPx1lLeLbukFdLYqZp5QvARhYMkx3wW85iIsrRUWZux7hORCCA=="
 }
