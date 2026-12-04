@@ -1,34 +1,34 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.33",
-  "released_at": "2026-12-04T16:13:23.810277+00:00",
+  "version": "0.2.34",
+  "released_at": "2026-12-04T23:10:24.387321+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.33/CloserAI-update-windows.zip",
-      "sha256": "fcd0f199d8f802415ed09612d63b03317afaa83f8ed16c393bce5fa5076bcde1",
-      "size": 15505316,
-      "released_at": "2026-12-04T16:13:23.810277+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.34/CLOSERAI-update-windows.zip",
+      "sha256": "d13ba90dd435ee759cf6e83cdbc9d8efa87668f340a3fe9bf0d7fdbad58e720d",
+      "size": 15537315,
+      "released_at": "2026-12-04T23:10:24.387321+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.33/CloserAI-update-macos.zip",
-      "sha256": "841020974c8977405a83e533df872d64afd73be835271276f19f518dee87ab8b",
-      "size": 15605757,
-      "released_at": "2026-12-04T16:13:23.810277+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.34/CLOSERAI-update-macos.zip",
+      "sha256": "eb6ea082abb7e8bcd43d3acad382b798bf23290f44aa89f8620965fc64d377f6",
+      "size": 31255795,
+      "released_at": "2026-12-04T23:10:24.387321+00:00"
     },
     "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.33/CloserAI-Muse-0.2.33.tar.gz",
-      "sha256": "cc406f2a1a9690b43fe01c5d3e4ca5b9e243ecc15335d96abbabee6d0c2c1f7b",
-      "size": 543755,
-      "released_at": "2026-12-04T16:13:23.810277+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.34/CloserAI-Muse-0.2.34.tar.gz",
+      "sha256": "1f2724a482af7a93751c353843a06dc38ae213e84e35d8a7418bb1205c2ee8de",
+      "size": 569741,
+      "released_at": "2026-12-04T23:10:24.387321+00:00"
     }
   },
   "notes": {
-    "summary": "",
+    "summary": "Match: values written inside sentences are now paired and checked (mention lane). macOS: the resident helper now lives in its own helper app, fixing the normal-open failure. Search: excluded folders no longer leak through split queries.",
     "cautions": ""
   },
-  "signature": "XNGShsSJ0rD3P7IUka2kP/Yo79Eh9HYPx41mrF9KLOLOaOIIriunc2856jrpU8sAorWdMoR3jqou3kcsw1llBg=="
+  "signature": "1AUn7JmYSCO+LtnO5Wtjt3HbRlN//8xcWbuWCZBOfdNgRixG8MJfgszQ7So5aFHCOzl9IUcmTADUksOApshnDg=="
 }
