@@ -1,34 +1,34 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.42",
-  "released_at": "2026-12-05T22:29:58.337661+00:00",
+  "version": "0.2.43",
+  "released_at": "2026-12-05T23:50:07.067482+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.42/CLOSERAI-update-windows.zip",
-      "sha256": "b4614cb98e27214cf5e980aebde1bd8c5f065bbf19e0f44d17785cd517ed46ca",
-      "size": 15558398,
-      "released_at": "2026-12-05T22:29:58.337661+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.43/CLOSERAI-update-windows.zip",
+      "sha256": "41c829204e94698615a5f7c1888f28a1e7fcabf6885b4250f55fb2790ebb1d07",
+      "size": 15559919,
+      "released_at": "2026-12-05T23:50:07.067482+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.42/CLOSERAI-update-macos.zip",
-      "sha256": "6534a59c0b647249b50e9dd4f9e550db036fa9725d369561133b07a35200ee54",
-      "size": 31299772,
-      "released_at": "2026-12-05T22:29:58.337661+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.43/CLOSERAI-update-macos.zip",
+      "sha256": "93faa751ab7a3b1f9bff38b998fcc39e3b90082caf736003809af68e60d10923",
+      "size": 31299808,
+      "released_at": "2026-12-05T23:50:07.067482+00:00"
     },
     "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.42/CloserAI-Muse-0.2.42.tar.gz",
-      "sha256": "6b9b1a5bc5e5169be389cf8f35d17812bfeb745e75fdeb46277faf7552101d1c",
-      "size": 587673,
-      "released_at": "2026-12-05T22:29:58.337661+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.43/CloserAI-Muse-0.2.43.tar.gz",
+      "sha256": "dc3eff568281c3ea19d9e4181188130eb87de4706002bfb5d2e38a6893932684",
+      "size": 587977,
+      "released_at": "2026-12-05T23:50:07.067482+00:00"
     }
   },
   "notes": {
     "summary": "",
     "cautions": ""
   },
-  "signature": "LGWXy0wuIEVYS8d+64VL8zOBn+ZwnxP/S8f7C1XditKvqViRqt3GKz/wUkFoeV//kM5shsSEKkI66qRfy15yCA=="
+  "signature": "hZVt4ZvuebKfy/K3uhmJsayhy23zETPqMVDuI1emDu/s1MRj4L4rOc2pFM8A+8hKb9YHXkKVlZ+OjJXHczZUCg=="
 }
