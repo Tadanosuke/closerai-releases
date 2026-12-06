@@ -18,11 +18,17 @@
       "sha256": "764a267ebc8d9ec95eca5b0633908a1c81f31af0606d8f8d1ad13d9d680b0ca4",
       "size": 31306556,
       "released_at": "2026-12-06T08:40:40.002234+00:00"
+    },
+    "muse": {
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.46/CloserAI-Muse-0.2.46.tar.gz",
+      "sha256": "6a0d7f499e5b3493d1c3089a4abfe21f0a51f2a3a51a90c1fe750a65c6e8550a",
+      "size": 590603,
+      "released_at": "2026-12-06T08:48:49.262708+00:00"
     }
   },
   "notes": {
     "summary": "",
     "cautions": ""
   },
-  "signature": "VGMoKedxiCmTS5iD4YZjnothLf5QAVLAMGJID5gNUugV1KQnOnwtSlAVxnijaLJDEH4qPDfKA/90hVuiOAjoDA=="
+  "signature": "GJHKkiFAPHdoecl3A9/pblpuTU1TN0KoPnm4z6BmFRAtmLeVyUYPG/nD8j2g01Cj+/9hLF+Por5gLv4TQZdPCQ=="
 }
