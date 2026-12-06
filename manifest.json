@@ -1,34 +1,28 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.45",
-  "released_at": "2026-12-06T07:03:55.361727+00:00",
+  "version": "0.2.46",
+  "released_at": "2026-12-06T08:40:40.002234+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.45/CLOSERAI-update-windows.zip",
-      "sha256": "3923665e625cb13a3288025c3cb9a37f604802c0393c2a09567dbb90c71e7ceb",
-      "size": 15560606,
-      "released_at": "2026-12-06T07:03:55.361727+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.46/CLOSERAI-update-windows.zip",
+      "sha256": "4018f487caff7b898ac053d1069c94b5df7e0e6cf1fd00e8b7ba26c66a2ce5e3",
+      "size": 15563714,
+      "released_at": "2026-12-06T08:40:40.002234+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.45/CLOSERAI-update-macos.zip",
-      "sha256": "53aaaf3296d525610674ac3e40d7917cdb375bb01dd5d42a854d6e6eff5223dc",
-      "size": 31304481,
-      "released_at": "2026-12-06T07:03:55.361727+00:00"
-    },
-    "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.45/CloserAI-Muse-0.2.45.tar.gz",
-      "sha256": "b8a03093d75df880571edd901cceab889755310779efaafb44108de7da66090b",
-      "size": 589626,
-      "released_at": "2026-12-06T07:03:55.361727+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.46/CLOSERAI-update-macos.zip",
+      "sha256": "764a267ebc8d9ec95eca5b0633908a1c81f31af0606d8f8d1ad13d9d680b0ca4",
+      "size": 31306556,
+      "released_at": "2026-12-06T08:40:40.002234+00:00"
     }
   },
   "notes": {
     "summary": "",
     "cautions": ""
   },
-  "signature": "vknQ8HbX2mzD8Q5G/0LXDFCkGFAjkDpp7Wa1Ya3/jWgXuU/JIVx1SlWdfXjVVhRz0sxKMflodTNzrYG6VZAIAA=="
+  "signature": "VGMoKedxiCmTS5iD4YZjnothLf5QAVLAMGJID5gNUugV1KQnOnwtSlAVxnijaLJDEH4qPDfKA/90hVuiOAjoDA=="
 }
