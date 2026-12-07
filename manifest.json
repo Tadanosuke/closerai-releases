@@ -1,8 +1,8 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.50",
-  "released_at": "2026-12-07T01:55:43.240729+00:00",
+  "version": "0.2.51",
+  "released_at": "2026-12-07T20:01:47.555617+00:00",
   "distribution": {
     "enabled": true
   },
@@ -14,10 +14,10 @@
       "released_at": "2026-12-07T01:55:43.240729+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-macos.zip",
-      "sha256": "80327b75545e2cdec238d6123c3ad3a6334001c1ac507feba8d49f9779d3f46b",
-      "size": 31328612,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.51/CLOSERAI-update-macos.zip",
+      "sha256": "97a490e19de2b41df8f6ea0d1faf1a64dbe8f478f1b5519845f8651690440b7f",
+      "size": 31330955,
+      "released_at": "2026-12-07T20:01:47.555617+00:00"
     },
     "muse": {
       "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
@@ -27,7 +27,7 @@
     }
   },
   "notes": {
-    "summary": "",
+    "summary": "Fix index refresher ownership takeover (Task103)",
     "cautions": ""
   },
   "installers": {
@@ -38,11 +38,10 @@
       "released_at": "2026-12-07T01:55:43.240729+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Mac.dmg",
-      "sha256": "ef6fd76386473deb0716237c0a9dc39b0f2af25e0666185d157b50db466ca2f4",
-      "size": 29452060,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.51/CloserAI-Mac.dmg",
+      "sha256": "50d247f55292157549a825f9a46039debfe9bec48cde04cf7362c3d75f88ce1c",
+      "size": 29456431
     }
   },
-  "signature": "FpNKarkUWP/fIVswtaHu7snYUVW1DH+zJW18K8UgxW+GFVtWba8hFpEvIXWrW7IE/b2IgpYTdla9Vt30BSaxBw=="
+  "signature": "z/ZcsnH66Jj+ToaWohNiF6ugBFtLAnvSl4KwiezN+SVxEjJyvhQ6OusdUnwEV5hx6F4NUGykb/YKPRtvAZQkCw=="
 }
