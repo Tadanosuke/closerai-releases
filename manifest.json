@@ -1,48 +1,48 @@
 {
-  "format": "closer-update-manifest",
-  "manifest_version": 1,
-  "version": "0.2.53",
-  "released_at": "2026-12-08T03:08:01.618080+00:00",
-  "distribution": {
-    "enabled": true
+ "format": "closer-update-manifest",
+ "manifest_version": 1,
+ "version": "0.2.54",
+ "released_at": "2026-12-08T08:24:27.442424+00:00",
+ "distribution": {
+  "enabled": true
+ },
+ "artifacts": {
+  "windows": {
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip",
+   "sha256": "9db34a4d094d27f10c908b2cc85427dfa07a7978e4a65ca7f913a48c1664c292",
+   "size": 15575106,
+   "released_at": "2026-12-07T01:55:43.240729+00:00"
   },
-  "artifacts": {
-    "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip",
-      "sha256": "9db34a4d094d27f10c908b2cc85427dfa07a7978e4a65ca7f913a48c1664c292",
-      "size": 15575106,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
-    },
-    "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.53/CLOSERAI-update-macos.zip",
-      "sha256": "1b36adacee1698bb33a41485c602216034a6f9ea399fa8a6ef9a462cf2af67fa",
-      "size": 31338536,
-      "released_at": "2026-12-08T03:08:01.618080+00:00"
-    },
-    "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
-      "sha256": "ecb7d8f4f6d7a54cd22aa4d214e45cd9977f4c41045050835e52293aae902ff7",
-      "size": 596495,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
-    }
+  "macos": {
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.54/CLOSERAI-update-macos.zip",
+   "sha256": "cb894d847396e30abfc2a7abbb03e5ef144e82250fbf4872aa0daa6f5e26f1db",
+   "size": 31378492,
+   "released_at": "2026-12-08T08:24:27.442424+00:00"
   },
-  "notes": {
-    "summary": "Fix Windows Ctrl+C injection in liveness probe; fix zombie owner takeover in index refresher",
-    "cautions": ""
+  "muse": {
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
+   "sha256": "ecb7d8f4f6d7a54cd22aa4d214e45cd9977f4c41045050835e52293aae902ff7",
+   "size": 596495,
+   "released_at": "2026-12-07T01:55:43.240729+00:00"
+  }
+ },
+ "notes": {
+  "summary": "Move default Chrome profile out of the signed app bundle into the data directory (fixes codesign seal breakage)",
+  "cautions": ""
+ },
+ "installers": {
+  "windows": {
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Windows.exe",
+   "sha256": "0c03bdc887cc979ee62922d9af11c456d7182cbf413b0f1b50a5db9b5d89d193",
+   "size": 12151447,
+   "released_at": "2026-12-07T01:55:43.240729+00:00"
   },
-  "installers": {
-    "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Windows.exe",
-      "sha256": "0c03bdc887cc979ee62922d9af11c456d7182cbf413b0f1b50a5db9b5d89d193",
-      "size": 12151447,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
-    },
-    "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.53/CloserAI-Mac.dmg",
-      "sha256": "ede46d05a2cfb65137147ab6260c262a2a38ebddca92d01b372758b2ccea2703",
-      "size": 29465340,
-      "released_at": "2026-12-08T03:08:01.618080+00:00"
-    }
-  },
-  "signature": "Rz424OVK503rhZH0jDKC69BxRJwEl+OxhnAYmxvOZRi+T4Vnhpo7LcUCIwrPdeu+Be1NzSQ9pghKZKPON33zAQ=="
+  "macos": {
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.54/CloserAI-Mac.dmg",
+   "sha256": "76fdb31b17df8fbf14073554b36f4e84bcf096a7c6b898a56dc99105622a3d74",
+   "size": 29500099,
+   "released_at": "2026-12-08T08:24:27.442424+00:00"
+  }
+ },
+ "signature": "gKqZ7m2ED0AWZwmUQaw96vVao1kQ2J+7UpegSbIWIkn3MaIwThw5j9NeOBc7gYWNoNXxJkeSY42N7zddLeIpAA=="
 }
