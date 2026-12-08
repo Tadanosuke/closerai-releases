@@ -1,8 +1,8 @@
 {
  "format": "closer-update-manifest",
  "manifest_version": 1,
- "version": "0.2.54",
- "released_at": "2026-12-08T08:24:27.442424+00:00",
+ "version": "0.2.55",
+ "released_at": "2026-12-08T10:56:14.772374+00:00",
  "distribution": {
   "enabled": true
  },
@@ -14,10 +14,10 @@
    "released_at": "2026-12-07T01:55:43.240729+00:00"
   },
   "macos": {
-   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.54/CLOSERAI-update-macos.zip",
-   "sha256": "cb894d847396e30abfc2a7abbb03e5ef144e82250fbf4872aa0daa6f5e26f1db",
-   "size": 31378492,
-   "released_at": "2026-12-08T08:24:27.442424+00:00"
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.55/CLOSERAI-update-macos.zip",
+   "sha256": "7c275264a9ec695d10e282c86e116e8555245e5343947a521a609017603e4456",
+   "size": 31379265,
+   "released_at": "2026-12-08T10:56:14.772374+00:00"
   },
   "muse": {
    "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
@@ -27,7 +27,7 @@
   }
  },
  "notes": {
-  "summary": "Move default Chrome profile out of the signed app bundle into the data directory (fixes codesign seal breakage)",
+  "summary": "Fix macOS update target: swap the whole app bundle (was swapping only the nested helper, leaving version stale and breaking the outer signature)",
   "cautions": ""
  },
  "installers": {
@@ -38,11 +38,11 @@
    "released_at": "2026-12-07T01:55:43.240729+00:00"
   },
   "macos": {
-   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.54/CloserAI-Mac.dmg",
-   "sha256": "76fdb31b17df8fbf14073554b36f4e84bcf096a7c6b898a56dc99105622a3d74",
-   "size": 29500099,
-   "released_at": "2026-12-08T08:24:27.442424+00:00"
+   "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.55/CloserAI-Mac.dmg",
+   "sha256": "d69b8e2b6e559199a7448f0d8f703a1d6bcd32c3172d877fa0a2837d46ffc1d5",
+   "size": 29499587,
+   "released_at": "2026-12-08T10:56:14.772374+00:00"
   }
  },
- "signature": "gKqZ7m2ED0AWZwmUQaw96vVao1kQ2J+7UpegSbIWIkn3MaIwThw5j9NeOBc7gYWNoNXxJkeSY42N7zddLeIpAA=="
+ "signature": "OHXyjYd6aizIjxkKjkdhDqa+szNiokFN0f8SMUG6x9xNJmKt1v/6+b66Ve/SeOBY6Uu3WGVvecFAUl5fHw8cCQ=="
 }
