@@ -1,8 +1,8 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.51",
-  "released_at": "2026-12-07T20:01:47.555617+00:00",
+  "version": "0.2.53",
+  "released_at": "2026-12-08T03:08:01.618080+00:00",
   "distribution": {
     "enabled": true
   },
@@ -14,10 +14,10 @@
       "released_at": "2026-12-07T01:55:43.240729+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.51/CLOSERAI-update-macos.zip",
-      "sha256": "97a490e19de2b41df8f6ea0d1faf1a64dbe8f478f1b5519845f8651690440b7f",
-      "size": 31330955,
-      "released_at": "2026-12-07T20:01:47.555617+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.53/CLOSERAI-update-macos.zip",
+      "sha256": "1b36adacee1698bb33a41485c602216034a6f9ea399fa8a6ef9a462cf2af67fa",
+      "size": 31338536,
+      "released_at": "2026-12-08T03:08:01.618080+00:00"
     },
     "muse": {
       "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
@@ -27,7 +27,7 @@
     }
   },
   "notes": {
-    "summary": "Fix index refresher ownership takeover (Task103)",
+    "summary": "Fix Windows Ctrl+C injection in liveness probe; fix zombie owner takeover in index refresher",
     "cautions": ""
   },
   "installers": {
@@ -38,10 +38,11 @@
       "released_at": "2026-12-07T01:55:43.240729+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.51/CloserAI-Mac.dmg",
-      "sha256": "50d247f55292157549a825f9a46039debfe9bec48cde04cf7362c3d75f88ce1c",
-      "size": 29456431
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.53/CloserAI-Mac.dmg",
+      "sha256": "ede46d05a2cfb65137147ab6260c262a2a38ebddca92d01b372758b2ccea2703",
+      "size": 29465340,
+      "released_at": "2026-12-08T03:08:01.618080+00:00"
     }
   },
-  "signature": "z/ZcsnH66Jj+ToaWohNiF6ugBFtLAnvSl4KwiezN+SVxEjJyvhQ6OusdUnwEV5hx6F4NUGykb/YKPRtvAZQkCw=="
+  "signature": "Rz424OVK503rhZH0jDKC69BxRJwEl+OxhnAYmxvOZRi+T4Vnhpo7LcUCIwrPdeu+Be1NzSQ9pghKZKPON33zAQ=="
 }
