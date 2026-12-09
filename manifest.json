@@ -1,17 +1,17 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.57",
-  "released_at": "2026-12-09T05:18:21.234051+00:00",
+  "version": "0.2.58",
+  "released_at": "2026-12-09T14:18:02.921837+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.57/CLOSERAI-update-macos.zip",
-      "sha256": "8ec865c353273d6eb13e18181200ee6efeb197223a2717a80f50436731d85e4a",
-      "size": 31380763,
-      "released_at": "2026-12-09T05:18:21.234051+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.58/CLOSERAI-update-macos.zip",
+      "sha256": "4e75611b8b23d6f832592053bc329c6a8af3ec54e1f779e95fba733a79ac8c3d",
+      "size": 31382071,
+      "released_at": "2026-12-09T14:18:02.921837+00:00"
     },
     "windows": {
       "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip",
@@ -27,7 +27,7 @@
     }
   },
   "notes": {
-    "summary": "Fix license redemption: a redeemed code now replaces an ended/inactive license (Task116); licenses in force are never replaced",
+    "summary": "Fix duplicate app window on launch: the macOS launch event no longer reopens a second window (Task124)",
     "cautions": ""
   },
   "installers": {
@@ -38,11 +38,11 @@
       "released_at": "2026-12-07T01:55:43.240729+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.57/CloserAI-Mac.dmg",
-      "sha256": "69b1bade0b65fa489c270a0d220e8269369d38f2a0136d955462a762af26ac32",
-      "size": 29505665,
-      "released_at": "2026-12-09T05:18:21.234051+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.58/CloserAI-Mac.dmg",
+      "sha256": "5342e57be135ed90825bfcb808ec5a51231f947b22e08c3e7295fdfabcd8e8f5",
+      "size": 29505403,
+      "released_at": "2026-12-09T14:18:02.921837+00:00"
     }
   },
-  "signature": "ZSh5eakhD/0+SucYq5eX6gTKn9ss9qcQzyR52cys/hRiFhhd03v7v0ZRWiffhIeBkzYKaI7YeL35QZZKfDhFAw=="
+  "signature": "0u5v/Pksxa6ZX2/7lVmcZjBCYIQZWOWlCFPngtr/bYVOLOk3WxVdg6hXBe7kNgTwVhBnTet6SUTYwmlq8xccCw=="
 }
