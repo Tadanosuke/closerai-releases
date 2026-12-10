@@ -1,23 +1,23 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.60",
-  "released_at": "2026-12-09T17:32:44.446278+00:00",
+  "version": "0.2.61",
+  "released_at": "2026-12-10T04:14:48.689213+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
-    "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.60/CLOSERAI-update-macos.zip",
-      "sha256": "72bfd21f5067f9ed515df95e430d90b84a117655274ceefd2b0f0fb78c6d4143",
-      "size": 31383615,
-      "released_at": "2026-12-09T17:32:44.446278+00:00"
-    },
     "windows": {
       "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip",
       "sha256": "9db34a4d094d27f10c908b2cc85427dfa07a7978e4a65ca7f913a48c1664c292",
       "size": 15575106,
       "released_at": "2026-12-07T01:55:43.240729+00:00"
+    },
+    "macos": {
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.61/CLOSERAI-update-macos.zip",
+      "sha256": "46fc86ae9d02a4e023d15951c96cc6fa847a6d53ca36796237880c1d1b294085",
+      "size": 31390947,
+      "released_at": "2026-12-10T04:14:48.689213+00:00"
     },
     "muse": {
       "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
@@ -27,22 +27,8 @@
     }
   },
   "notes": {
-    "summary": "Fix update_check reporting the pre-update version after an in-app update (Task125)",
+    "summary": "",
     "cautions": ""
   },
-  "installers": {
-    "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Windows.exe",
-      "sha256": "0c03bdc887cc979ee62922d9af11c456d7182cbf413b0f1b50a5db9b5d89d193",
-      "size": 12151447,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
-    },
-    "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.60/CloserAI-Mac.dmg",
-      "sha256": "0d9e5e4ba52795bf9903687984fff047d9bc0dda61852ff1cb229cbaaf5cb020",
-      "size": 29508518,
-      "released_at": "2026-12-09T17:32:44.446278+00:00"
-    }
-  },
-  "signature": "9MsVBNI9TYtAxAtd71heStoqp1Rc6zFjR+wsOWsjuL2Z2kYCV+aQZg9Eke8nmkxgBswguh2RR2yWp+WGDQnkDA=="
+  "signature": "YfjWQjgNnnpVOQlYkkJ0yrPCqQpqSzUsVPxMtaxr/9H7ijbkFzcPKu7D/fEFS3xwjYvc3mQuRB9XjZ1lk72MBg=="
 }
