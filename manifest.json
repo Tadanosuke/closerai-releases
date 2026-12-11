@@ -13,10 +13,10 @@
       "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz"
     },
     "windows": {
-      "released_at": "2026-12-07T01:55:43.240729+00:00",
-      "sha256": "9db34a4d094d27f10c908b2cc85427dfa07a7978e4a65ca7f913a48c1664c292",
-      "size": 15575106,
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.66/CLOSERAI-update-windows.zip",
+      "sha256": "36950fd79b45d479a39536e641129ff8ff56b976c0b18c341791107c5416e6cc",
+      "size": 14588441,
+      "released_at": "2026-12-11T17:43:19.845395+00:00"
     }
   },
   "distribution": {
@@ -28,7 +28,7 @@
     "cautions": "",
     "summary": ""
   },
-  "released_at": "2026-12-11T11:15:20.905322+00:00",
-  "signature": "oKlfnX+t+nUfWXPKmDaAKK1+LA9uVqG4HPrR6uqjHCgXNCaI/oQ7FkyLOtflH9m/l5E9LO5vWc3Mtec0egleAw==",
-  "version": "0.2.66"
+  "released_at": "2026-12-11T17:43:19.845395+00:00",
+  "version": "0.2.66",
+  "signature": "9UbbFt4PHJ1leefFiFZOo8MoFDs2WGEUTQMxmFR+GLwABXv4fog01Bnze+MpNjnrQCG6uIFvbTha0nR9r1NBDg=="
 }
