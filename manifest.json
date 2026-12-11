@@ -1,34 +1,34 @@
 {
-  "format": "closer-update-manifest",
-  "manifest_version": 1,
-  "version": "0.2.66",
-  "released_at": "2026-12-11T10:11:00.790937+00:00",
+  "artifacts": {
+    "macos": {
+      "released_at": "2026-12-11T11:15:20.905322+00:00",
+      "sha256": "f8bc67f437c6d4e2dec931db60b6f39164814fa9acb995d41fa907f674e6873f",
+      "size": 31442194,
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.66/CLOSERAI-update-macos.zip"
+    },
+    "muse": {
+      "released_at": "2026-12-07T01:55:43.240729+00:00",
+      "sha256": "ecb7d8f4f6d7a54cd22aa4d214e45cd9977f4c41045050835e52293aae902ff7",
+      "size": 596495,
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz"
+    },
+    "windows": {
+      "released_at": "2026-12-07T01:55:43.240729+00:00",
+      "sha256": "9db34a4d094d27f10c908b2cc85427dfa07a7978e4a65ca7f913a48c1664c292",
+      "size": 15575106,
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip"
+    }
+  },
   "distribution": {
     "enabled": true
   },
-  "artifacts": {
-    "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.66/CLOSERAI-update-macos.zip",
-      "sha256": "f8bc67f437c6d4e2dec931db60b6f39164814fa9acb995d41fa907f674e6873f",
-      "size": 31442194,
-      "released_at": "2026-12-11T10:11:00.790937+00:00"
-    },
-    "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CLOSERAI-update-windows.zip",
-      "sha256": "9db34a4d094d27f10c908b2cc85427dfa07a7978e4a65ca7f913a48c1664c292",
-      "size": 15575106,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
-    },
-    "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz",
-      "sha256": "ecb7d8f4f6d7a54cd22aa4d214e45cd9977f4c41045050835e52293aae902ff7",
-      "size": 596495,
-      "released_at": "2026-12-07T01:55:43.240729+00:00"
-    }
-  },
+  "format": "closer-update-manifest",
+  "manifest_version": 1,
   "notes": {
-    "summary": "",
-    "cautions": ""
+    "cautions": "",
+    "summary": ""
   },
-  "signature": "9G35iB5+OxiA1jMyzdtbmltkPhheRPSss84wcCtnsYOu7eI1e8A+EsNSfWQB/wIJHtgAHH7Y38EsC855+HWVBQ="
+  "released_at": "2026-12-11T11:15:20.905322+00:00",
+  "signature": "oKlfnX+t+nUfWXPKmDaAKK1+LA9uVqG4HPrR6uqjHCgXNCaI/oQ7FkyLOtflH9m/l5E9LO5vWc3Mtec0egleAw==",
+  "version": "0.2.66"
 }
