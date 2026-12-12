@@ -1,34 +1,34 @@
 {
-  "artifacts": {
-    "macos": {
-      "released_at": "2026-12-11T11:15:20.905322+00:00",
-      "sha256": "f8bc67f437c6d4e2dec931db60b6f39164814fa9acb995d41fa907f674e6873f",
-      "size": 31442194,
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.66/CLOSERAI-update-macos.zip"
-    },
-    "muse": {
-      "released_at": "2026-12-07T01:55:43.240729+00:00",
-      "sha256": "ecb7d8f4f6d7a54cd22aa4d214e45cd9977f4c41045050835e52293aae902ff7",
-      "size": 596495,
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.50/CloserAI-Muse-0.2.50.tar.gz"
-    },
-    "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.66/CLOSERAI-update-windows.zip",
-      "sha256": "36950fd79b45d479a39536e641129ff8ff56b976c0b18c341791107c5416e6cc",
-      "size": 14588441,
-      "released_at": "2026-12-11T17:43:19.845395+00:00"
-    }
-  },
+  "format": "closer-update-manifest",
+  "manifest_version": 1,
+  "version": "0.2.67",
+  "released_at": "2026-12-12T04:21:23.405441+00:00",
   "distribution": {
     "enabled": true
   },
-  "format": "closer-update-manifest",
-  "manifest_version": 1,
-  "notes": {
-    "cautions": "",
-    "summary": ""
+  "artifacts": {
+    "windows": {
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.67/CLOSERAI-update-windows.zip",
+      "sha256": "c48c3a8985e2eb99a84d4520626865b94a1ddb56877ee7e9c1b43f38afa9cee2",
+      "size": 14588927,
+      "released_at": "2026-12-12T04:21:23.405441+00:00"
+    },
+    "macos": {
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.67/CLOSERAI-update-macos.zip",
+      "sha256": "acdd66076fd29fd900f646714420ec70e898f639c4ba014a52a259ff8be233b7",
+      "size": 31445774,
+      "released_at": "2026-12-12T04:21:23.405441+00:00"
+    },
+    "muse": {
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.67/CloserAI-Muse-0.2.50.tar.gz",
+      "sha256": "ecb7d8f4f6d7a54cd22aa4d214e45cd9977f4c41045050835e52293aae902ff7",
+      "size": 596495,
+      "released_at": "2026-12-07T01:55:43.240729+00:00"
+    }
   },
-  "released_at": "2026-12-11T17:43:19.845395+00:00",
-  "version": "0.2.66",
-  "signature": "9UbbFt4PHJ1leefFiFZOo8MoFDs2WGEUTQMxmFR+GLwABXv4fog01Bnze+MpNjnrQCG6uIFvbTha0nR9r1NBDg=="
+  "notes": {
+    "summary": "",
+    "cautions": ""
+  },
+  "signature": "6RQh4SlSxC+z8udU/yH6NcUmGZVELmkx+MD3URIx1jgA/RtI7o6kZVmho/TgOAgFxDDJqJ8rQuQMzbJWKpGVCg=="
 }
