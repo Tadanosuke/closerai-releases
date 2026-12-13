@@ -1,34 +1,28 @@
 {
   "format": "closer-update-manifest",
   "manifest_version": 1,
-  "version": "0.2.69",
-  "released_at": "2026-12-13T01:59:31.547799+00:00",
+  "version": "0.2.70",
+  "released_at": "2026-12-13T15:59:33.304697+00:00",
   "distribution": {
     "enabled": true
   },
   "artifacts": {
     "windows": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.69/CLOSERAI-update-windows.zip",
-      "sha256": "c3f35705a02ee46922cde9f0ef1408b5ef74dbf800b1e9eac6e717daa2da672b",
-      "size": 14592801,
-      "released_at": "2026-12-13T01:59:31.547799+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.70/CLOSERAI-update-windows.zip",
+      "sha256": "dc8420d69ac04691af037ca3b5232aaee613d33c80a4c1968f4e73333c25bd79",
+      "size": 14593525,
+      "released_at": "2026-12-13T15:59:33.304697+00:00"
     },
     "macos": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.69/CLOSERAI-update-macos.zip",
-      "sha256": "3a97fd1f6e942e7ada9efa4e2ce66cbbea3e8d3e65cdb2e66e14faa4e5b8c8e5",
-      "size": 31455764,
-      "released_at": "2026-12-13T01:59:31.547799+00:00"
-    },
-    "muse": {
-      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.69/CloserAI-Muse-0.2.69.tar.gz",
-      "sha256": "0b7c1a503c219cc5f81b0b6e96d26e33c7b4c312e4cc20facf4bb1d7ecfa0cf6",
-      "size": 673068,
-      "released_at": "2026-12-13T01:59:31.547799+00:00"
+      "url": "https://github.com/Tadanosuke/closerai-releases/releases/download/v0.2.70/CLOSERAI-update-macos.zip",
+      "sha256": "225973af2de794a8a5b721b9f40396ed1bb100bf1368754c38089c13abc2f8a8",
+      "size": 31456876,
+      "released_at": "2026-12-13T15:59:33.304697+00:00"
     }
   },
   "notes": {
     "summary": "",
     "cautions": ""
   },
-  "signature": "hGYDfggOY06shbZbbEuaSFDpV3PYPn8xmgbx4g4byU2P3QdXQxyYxBpQPrKeCsRoDkVzgE4uZ0sZwDbvH39OBA=="
+  "signature": "JmgbNOztWTccmvXnvqAS6kMfOMDTdrKi2+SuozgoHkDRXayPzvddvBS2YGviNJNzw6YqZqoAE7HdkW3R797ADA=="
 }
